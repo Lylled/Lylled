@@ -13,13 +13,12 @@ At the moment I'm most interested in AI in software development, Cyber Security 
 ### Coding
 - **Most used technologies:** React, JavaScript and TypeScript
 - **Languages I have basic working knowledge in:**  Python, C++, C, Java, Kotlin, CSS and HTML
-- **AI-assisted coding:** Generally my school work is manually coded and my own projects are AI-assisted. I use AI as a tool to work faster, while understanding and reviewing every line I ship.
 - **Other:** GitHub, Docker, API basics
 
 ### AI
-- **AI-assisted development:** AI as a daily tool in my own projects, with every line understood and reviewed
+- **AI-assisted coding:** Generally my school work is manually coded and my own projects are AI-assisted. I use AI as a tool to work faster, while understanding and reviewing every line I ship.
 - **AI workflow automation:** Scheduled AI agent tasks (more below)
-- **AI in projects:** LLM-based tagging and descriptions in the Name Generator's data pipeline (more below) and an AI answering bot for short-term rental guest messages (in progress)
+- **AI in projects:** For example: AI-based receipt reading and category suggestions in Kuittikamu (more below), LLM-based tagging and descriptions in the Nimikirja's data pipeline (more below), and an AI answering bot for short-term rental guest messages (in progress)
 
 ### Cyber Security
 - **Security fundamentals:** Core concepts, common attack types and best practices 
@@ -45,7 +44,7 @@ My contributions included frontend authentication state management, account dele
 
 ### [Kuittikamu - budgeting app (in progress)](https://github.com/Lylled/Expense-App)
 
-Mobile application built in my own time to track personal and household expenses from receipts. It uses Google's ML Kit for on-device text recognition, combined with a native document scanner (Jetpack Compose via Expo's @expo/ui) that detects, crops, and deskews the receipt before reading it. The app is built with React Native, Expo Router, and TypeScript, with Supabase (PostgreSQL + Row Level Security) handling authentication and data storage, currently targeting Android. It differs from banks' own budget trackers by being more flexible and customizable.
+Mobile application built in my own time to track personal and household expenses from receipts. A photo of the receipt is sent to Google's Gemini vision model through a Supabase Edge Function, which reads it directly. It suggests a category for each purchased item, weighing the user's own purchase history alongside the category names. Additional features include budgeting. The app is built with React Native, Expo Router, and TypeScript, with Supabase (PostgreSQL + Row Level Security) handling authentication and data storage, currently targeting Android. It differs from banks' own budget trackers by being more flexible and customizable.
 
 ### [Nimikirja - Finnish name generator](https://github.com/Lylled/nimikirja) ➡️ [Live Demo](https://lylled.github.io/nimikirja/)
 
