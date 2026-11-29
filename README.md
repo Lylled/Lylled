@@ -18,7 +18,7 @@ At the moment I'm most interested in AI in software development, Cyber Security 
 ### AI
 - **AI-assisted coding:** Generally my school work is manually coded and my own projects are AI-assisted. I use AI as a tool to work faster, while understanding and reviewing every line I ship.
 - **AI workflow automation:** Scheduled AI agent tasks (more below)
-- **AI in projects:** For example: AI-based receipt reading and category suggestions in Kuittikamu (more below), LLM-based tagging and descriptions in the Nimikirja's data pipeline (more below), and an AI answering bot for short-term rental guest messages (in progress)
+- **Examples of AI in projects:** AI-based receipt reading and category suggestions in Kuittikamu (more below), LLM-based tagging and descriptions in the Nimikirja's data pipeline (more below), and an AI answering bot for short-term rental guest messages (in progress)
 
 ### Cyber Security
 - **Security fundamentals:** Core concepts, common attack types and best practices 
