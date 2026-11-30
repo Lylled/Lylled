@@ -69,5 +69,6 @@ After completing the projects I'm working on at the moment, I want to focus on C
 - [AI automated answering bot for short-term rental management](https://github.com/Lylled/automaticanswer)
 
 **Projects I'm planning**
+- Phishing email analysis agent
 - Personal AI assistant
-- Electricity price tracker
+- Electricity price tracker with AI forecasting
