@@ -40,7 +40,7 @@ Here are a couple of picks from what I have done during studies and in my free t
 
 Full-stack web application developed as a group for a Web Programming course. The application uses The Movie Database (TMDB) API to retrieve movie and TV show information. It is built with React, Node.js, Express, and PostgreSQL, with Docker used to run the application services. In addition to the required features, the project includes an AI-powered recommendation system that provides personalized movie and TV show suggestions based on each user's favorites and reviews.
 
-My contributions included frontend authentication state management, account deletion, the "Now Showing in Theatres" feature, and the full group functionality: creating and deleting groups, join requests, member management, as well as adding movies and TV shows to group pages. I also built the home page and the favorite list sharing feature, and served as the team's Scrum Master.
+My contributions included frontend authentication state management, account deletion, the "Now Showing in Theatres" feature, and the full group functionality: creating and deleting groups, join requests, member management, as well as adding movies and TV shows to group pages. I also built the home page and the favorite list sharing feature, and served as the team's Scrum Master. Grade 5/5.
 
 ### [Kuittikamu - budgeting app (in progress)](https://github.com/Lylled/Expense-App)
 
