@@ -16,7 +16,7 @@ At the moment I'm most interested in AI in software development, Cyber Security 
 - **Other:** GitHub, Docker, API basics
 
 ### AI
-- **AI-assisted coding:** My school work is mostly coded by hand, while my own projects are usually built with AI. I make the design and security decisions and verify the result with type checks, linting, automated tests and testing on a real device.
+- **AI-assisted coding:** In my own projects AI usually writes most of the code and I act as the lead developer: I decide what gets built and how it should be secured, set the coding rules the AI follows, and make sure every change passes type checks, linting and automated tests before it ships. My school work is mostly coded by hand.
 - **AI workflow automation:** Scheduled AI agent tasks (more below)
 - **Examples of AI in projects:** AI-based receipt reading, category suggestions and an AI assistant in Menoluotsi (more below), LLM-based tagging and descriptions in the Nimikirja's data pipeline (more below), and an AI answering bot for short-term rental guest messages (in progress)
 
