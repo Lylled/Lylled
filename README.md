@@ -36,7 +36,7 @@ At the moment I'm most interested in AI in software development, Cyber Security 
 
 Here are a couple of picks from what I have done during studies and in my free time. 
 
-### [Menoluotsi - budgeting app (in progress)](https://github.com/Lylled/Expense-App)
+### [Menoluotsi - budgeting app](https://github.com/Lylled/Expense-App)
 
 Expense tracking app built in my own time for personal and household spending. A photo of a receipt is sent to Google's Gemini vision model through a Supabase Edge Function, which reads the store, date and items directly and suggests a category for each item, weighing the user's own purchase history alongside the category names. The app also has an AI assistant, Kari, built on Anthropic's Claude: it answers questions about the user's own spending, draws charts and can propose adding an expense or setting a budget, but never writes anything itself. Every change is saved only after the user confirms it. Other features include monthly and project budgets, recurring expenses, spending summaries by category, sharing a category with another user through an email invite, CSV export and an optional PIN or biometric app lock.
 
