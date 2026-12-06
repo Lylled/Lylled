@@ -18,7 +18,7 @@ At the moment I'm most interested in AI in software development, Cyber Security 
 ### AI
 - **AI-assisted coding:** Generally my school work is manually coded and my own projects are AI-assisted. I use AI as a tool to work faster, while understanding and reviewing every line I ship.
 - **AI workflow automation:** Scheduled AI agent tasks (more below)
-- **Examples of AI in projects:** AI-based receipt reading and category suggestions in Kuittikamu (more below), LLM-based tagging and descriptions in the Nimikirja's data pipeline (more below), and an AI answering bot for short-term rental guest messages (in progress)
+- **Examples of AI in projects:** AI-based receipt reading, category suggestions and an AI assistant in Menoluotsi (more below), LLM-based tagging and descriptions in the Nimikirja's data pipeline (more below), and an AI answering bot for short-term rental guest messages (in progress)
 
 ### Cyber Security
 - **Security fundamentals:** Core concepts, common attack types and best practices 
@@ -36,15 +36,17 @@ At the moment I'm most interested in AI in software development, Cyber Security 
 
 Here are a couple of picks from what I have done during studies and in my free time. 
 
+### [Menoluotsi - budgeting app (in progress)](https://github.com/Lylled/Expense-App)
+
+Expense tracking app built in my own time for personal and household spending. A photo of a receipt is sent to Google's Gemini vision model through a Supabase Edge Function, which reads the store, date and items directly and suggests a category for each item, weighing the user's own purchase history alongside the category names. The app also has an AI assistant, Kari, built on Anthropic's Claude: it answers questions about the user's own spending, draws charts and can propose adding an expense or setting a budget, but never writes anything itself. Every change is saved only after the user confirms it. Other features include monthly and project budgets, recurring expenses, spending summaries by category, sharing a category with another user through an email invite, CSV export and an optional PIN or biometric app lock.
+
+The app is built with React Native, Expo and TypeScript for Android, with a separate website-style layout for the web version. The project has unit tests in Jest and SQL tests that check what each user is allowed to access. It differs from banks' own budget trackers by being more flexible and customizable.
+
 ### [Movie App](https://github.com/oamk-group-14/movie-web-app)
 
 Full-stack web application developed as a group for a Web Programming course. The application uses The Movie Database (TMDB) API to retrieve movie and TV show information. It is built with React, Node.js, Express, and PostgreSQL, with Docker used to run the application services. In addition to the required features, the project includes an AI-powered recommendation system that provides personalized movie and TV show suggestions based on each user's favorites and reviews.
 
 My contributions included frontend authentication state management, account deletion, the "Now Showing in Theatres" feature, and the full group functionality: creating and deleting groups, join requests, member management, as well as adding movies and TV shows to group pages. I also built the home page and the favorite list sharing feature, and served as the team's Scrum Master. Grade 5/5.
-
-### [Kuittikamu - budgeting app (in progress)](https://github.com/Lylled/Expense-App)
-
-Mobile application built in my own time to track personal and household expenses from receipts. A photo of the receipt is sent to Google's Gemini vision model through a Supabase Edge Function, which reads it directly. It suggests a category for each purchased item, weighing the user's own purchase history alongside the category names. Additional features include budgeting. The app is built with React Native, Expo Router, and TypeScript, with Supabase (PostgreSQL + Row Level Security) handling authentication and data storage, currently targeting Android. It differs from banks' own budget trackers by being more flexible and customizable.
 
 ### [Nimikirja - Finnish name generator](https://github.com/Lylled/nimikirja) ➡️ [Live Demo](https://lylled.github.io/nimikirja/)
 
