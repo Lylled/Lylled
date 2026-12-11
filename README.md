@@ -71,6 +71,6 @@ After completing the projects I'm working on at the moment, I want to focus on C
 - TryHackMe - Cyber Security 101 course
 
 **Projects I'm planning**
-- Phishing email analysis agent
-- Personal AI assistant
-- Electricity price tracker with AI forecasting
+- Phishing email analysis agent, including testing its resilience against prompt injection
+- Rebuilding an existing agent with LangChain/LangGraph to compare it with my framework-free implementation
+- Electricity price tracker with AI-based forecasting
